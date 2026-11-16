@@ -1,5 +1,6 @@
 const root = document.documentElement;
 const skills = document.querySelector('.skill-list');
+const work = document.querySelector('#work');
 
 window.onload = function(){
     // Loads the colour scheme user is using on their system by default
