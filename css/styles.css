@@ -200,12 +200,14 @@ header a{
 .skill-list{
     /* position: sticky;
     top: 0; */
-    z-index: 10;
-
-    padding-bottom: 0.5rem;
-    /* min-height: 20rem; think about keeping the sizing between the tabs consistent*/
+    /* z-index: 10; */
+    /* padding-bottom: 0.5rem; */
+    
     border-radius: 1rem;
     border: 0.2rem solid var(--thm-2);
+    overflow: hidden;
+    
+    /* min-height: 20rem; think about keeping the sizing between the tabs consistent*/
 }
 
 .skill-tabs{
