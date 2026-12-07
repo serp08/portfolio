@@ -8,6 +8,7 @@
  thm-1:
  thm-2: main text
  thm-3: for headers and tabs
+ thm-4: section background
  */
 :root.dark{
     --bgc: #564537;
@@ -16,6 +17,8 @@
     /* --thm-3: #c2b1a0; */
     --thm-3: #473227;
     /* --thm-3: #8f7a5d; */
+    --thm-4: #d5be9e;
+    --contrast: #bf7034;
 }
 
 :root.light{
@@ -25,6 +28,7 @@
     --thm-3: #466256;
     --thm-4: #c2b1a0;
 
+    --constrast: #1b1730;
 }
 
 :root, body{
@@ -34,7 +38,7 @@
 
 :root{ /* set font families, Cascadia Mono for code-esque
     --ff-headings: */
-    
+    --section-margins: 3rem 0;
     --site-padding: 0 15%;
 }
 
@@ -156,6 +160,7 @@ header a{
 
     & h1{
         margin-top: 2rem;
+        color: var(--contrast);
     }
     
     & button{
@@ -179,6 +184,24 @@ header a{
     grid-template-rows: auto;
 }
 
+
+/* interest statement */
+.hook{
+    padding: var(--site-padding);
+    margin: var(--section-margins);
+}
+
+.info{
+    width: 100%;
+    
+    background-color: var(--thm-4);
+    border-radius: 1rem;
+    border: 0.2rem solid var(--thm-3);
+    overflow: hidden;
+}
+
+
+/* experiences and skillset */
 .main-content{
     display: flex;
     gap: 2rem;
@@ -199,14 +222,14 @@ header a{
 /* styling for skills tab on the right of user's screen; used for filtering */
 .skill-list{
     /* position: sticky;
-    top: 0; */
-    /* z-index: 10; */
-    /* padding-bottom: 0.5rem; */
+    top: 0;
+    z-index: 10;
+    padding-bottom: 0.5rem; */
     
     border-radius: 1rem;
     border: 0.2rem solid var(--thm-2);
     overflow: hidden;
-    
+
     /* min-height: 20rem; think about keeping the sizing between the tabs consistent*/
 }
 
