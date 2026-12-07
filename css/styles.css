@@ -186,12 +186,8 @@ header a{
 
 
 /* interest statement */
-.hook{
-    padding: var(--site-padding);
-    margin: var(--section-margins);
-}
-
 .info{
+    margin: var(--section-margins);
     width: 100%;
     
     background-color: var(--thm-4);
@@ -213,7 +209,7 @@ header a{
         flex-direction: column;
     }
     
-    & .skill-list{
+    & .sidebar{
         width: 35%;
     }
 }
