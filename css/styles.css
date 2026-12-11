@@ -25,10 +25,10 @@
     --bgc: #cfbeae;
     --thm-1: #f4e8d6;
     --thm-2: #734e38;
-    --thm-3: #466256;
-    --thm-4: #c2b1a0;
+    --thm-3: #c2b1a0;
+    --thm-4: #1b1730;
 
-    --constrast: #1b1730;
+    --contrast: #466256;
 }
 
 :root, body{
@@ -45,15 +45,6 @@
 body{
     display: flex;
     flex-direction: column;
-}
-
-.break{
-    align-self: center;
-    size: 0;
-    width: 50%;
-    /* border-top: dotted ; */
-
-    margin: 3rem;
 }
 
 /* header contents */
@@ -178,10 +169,41 @@ header a{
     }
 }
 
+.break{
+    align-self: center;
+    size: 0;
+    width: 70%;
+    /* border-top: dotted ; */
+
+    margin-bottom: 3rem;
+}
+
+.subheading-divider{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    margin-top: 3rem;
+    & h2{
+        margin-left: 1rem;
+        padding: var(--site-padding);
+    }
+}
+
 .web-info{
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto;
+    background-color: var(--thm-3);
+
+    & *{
+        border: 0.2rem solid var(--thm-4);
+        padding: 0.5rem 0.2rem;
+    }
+
+    & h4 ~ h4{ /* avoids duplicate borders */
+        border-left: 0;
+    }
 }
 
 
