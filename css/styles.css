@@ -206,6 +206,11 @@ header a{
     }
 }
 
+.exp-details{
+    display: flex;
+    justify-content: space-between;
+}
+
 
 /* interest statement */
 .info{
